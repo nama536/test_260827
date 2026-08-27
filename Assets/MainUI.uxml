@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; width: 100%; height: 100%;">
+        <ui:VisualElement name="GachaList" style="flex-grow: 1; width: 600px; position: absolute; height: 800px; top: 120px; left: 300px; background-color: rgba(0, 0, 0, 0.3);">
+            <ui:Button text="NormalGacha" picking-mode="Position" name="NormalGacha" style="position: relative; top: 150px; left: 75px; height: 205px; width: 450px; -unity-font-style: bold; font-size: 45px;"/>
+            <ui:Button text="SpecialGacha&#10;" picking-mode="Position" name="SpecialGacha" style="position: relative; top: 200px; left: 75px; height: 205px; width: 450px; -unity-font-style: bold; font-size: 45px; background-color: rgb(228, 200, 134);"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Card" style="flex-grow: 1; width: 766px; position: absolute; height: 531px; top: 120px; left: 1032px; background-color: rgb(93, 169, 189);"/>
+    </ui:VisualElement>
+</ui:UXML>
